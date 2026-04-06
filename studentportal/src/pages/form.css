@@ -1,0 +1,72 @@
+body{
+background:#f4f6fb;
+}
+
+/* Center Form */
+
+.form-container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* Form Card */
+
+.form-box{
+width:350px;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+text-align:center;
+}
+
+/* Heading */
+
+.form-box h2{
+margin-bottom:20px;
+color:#333;
+}
+
+/* Inputs */
+
+.form-box input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:5px;
+font-size:14px;
+}
+
+/* Button */
+
+.form-box button{
+width:100%;
+padding:10px;
+margin-top:10px;
+background:#3b82f6;
+border:none;
+border-radius:5px;
+color:white;
+font-size:15px;
+cursor:pointer;
+}
+
+.form-box button:hover{
+background:#2563eb;
+}
+
+/* Link */
+
+.form-box p{
+margin-top:12px;
+font-size:13px;
+cursor:pointer;
+color:#555;
+}
+
+.form-box p:hover{
+color:#3b82f6;
+}
